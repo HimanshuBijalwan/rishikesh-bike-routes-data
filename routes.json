@@ -1,0 +1,57 @@
+[
+  {
+    "route": "Nepali Farm to Neelkanth Mahadev Temple",
+    "start": "Nepali Farm, Shyampur, Rishikesh",
+    "destination": "Neelkanth Mahadev Temple",
+    "distance_km": 20,
+    "difficulty": "moderate",
+    "road_type": "forest, steady climb",
+    "best_time": "early morning",
+    "trip_length": "half day",
+    "vehicle_recommended": "geared bike"
+  },
+  {
+    "route": "Nepali Farm to Kunjapuri Temple",
+    "start": "Nepali Farm, Shyampur, Rishikesh",
+    "destination": "Kunjapuri Temple",
+    "distance_km": 25,
+    "difficulty": "moderate",
+    "road_type": "ridge road, switchbacks near the top",
+    "best_time": "sunrise (leave ~4:30-5:00 AM)",
+    "trip_length": "half day",
+    "vehicle_recommended": "geared bike or scooter"
+  },
+  {
+    "route": "Nepali Farm to Tehri Lake",
+    "start": "Nepali Farm, Shyampur, Rishikesh",
+    "destination": "Tehri Lake",
+    "distance_km": 75,
+    "difficulty": "long, winding hill roads",
+    "road_type": "hill highway, some rough patches",
+    "best_time": "start early, full day",
+    "trip_length": "full day",
+    "vehicle_recommended": "geared bike"
+  },
+  {
+    "route": "Nepali Farm to Devprayag",
+    "start": "Nepali Farm, Shyampur, Rishikesh",
+    "destination": "Devprayag (Alaknanda-Bhagirathi confluence)",
+    "distance_km": 35,
+    "difficulty": "easy-moderate",
+    "road_type": "riverside highway",
+    "best_time": "morning to afternoon",
+    "trip_length": "half day",
+    "vehicle_recommended": "scooter or geared bike"
+  },
+  {
+    "route": "Nepali Farm to Shyampur riverside",
+    "start": "Nepali Farm, Shyampur, Rishikesh",
+    "destination": "Shyampur riverside stretch",
+    "distance_km": 5,
+    "difficulty": "easy",
+    "road_type": "local road",
+    "best_time": "evening",
+    "trip_length": "1-2 hours",
+    "vehicle_recommended": "scooter"
+  }
+]

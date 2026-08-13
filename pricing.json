@@ -1,0 +1,30 @@
+{
+  "currency": "INR",
+  "last_updated": "2026",
+  "note": "Ballpark ranges for Nepali Farm / Shyampur / Rishikesh area. Peak season (Char Dham Yatra months, Kanwar Mela) pushes rates higher. Multi-day and weekly bookings typically lower the daily rate.",
+  "vehicles": [
+    {
+      "type": "Scooter (Activa-class, automatic)",
+      "daily_rate_inr": { "min": 600, "max": 800 },
+      "deposit_inr": { "min": 500, "max": 800 },
+      "best_for": "town riding, ghats, short trips"
+    },
+    {
+      "type": "Geared bike (150-200cc)",
+      "daily_rate_inr": { "min": 800, "max": 1000 },
+      "deposit_inr": { "min": 800, "max": 1000 },
+      "best_for": "hill routes, Neelkanth, Kunjapuri"
+    },
+    {
+      "type": "Royal Enfield (350cc class)",
+      "daily_rate_inr": { "min": 1200, "max": 1500 },
+      "deposit_inr": { "min": 1000, "max": 1500 },
+      "best_for": "longer highway rides, Tehri Lake, touring"
+    }
+  ],
+  "documents_required": [
+    "Valid driving license (Indian nationals)",
+    "International Driving Permit + home country license (foreign nationals)",
+    "Government photo ID (Aadhaar / Passport)"
+  ]
+}
